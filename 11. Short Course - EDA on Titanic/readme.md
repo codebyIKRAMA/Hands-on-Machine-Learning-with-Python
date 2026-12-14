@@ -24,16 +24,19 @@ After cleaning, the data is the same as the original 891 passengers (except the 
 
 ### Class outline
 1. Import libraries
-2. Import data (`pd.read_csv`); other ways (Excel, GitHub link, Colab, Google Drive) are shown in read-only reference cells
-3. Look at the data: `head`, `tail`, `shape`, `info`, `describe`, `value_counts`
-4. Clean the data: duplicates, spelling mistakes, impossible values, missing values
-5. One column at a time: count plots, histograms, box plot, mean vs. median
-6. Encoding: `map` (label / ordinal), `pd.get_dummies` (one-hot)
-7. Export and import the cleaned data (`to_csv`, `read_csv`)
-8. Relationships with survival: `groupby`, `pivot_table`, heatmap, `pd.cut`, `crosstab`
-9. New columns: FamilySize, IsAlone, boys vs. men from the name, correlation
-10. Would you have survived? (simple filtering with your own values)
-11. Conclusion and EDA checklist
-12. Assignment, marking guide and where to find data (Data in Brief, IEEE DataPort, Scientific Data, Mendeley Data, Kaggle, UCI, World Bank, WHO, Bangladesh open data, ...)
+2. Pandas basics on a small superhero table (from the Python for Data Science class): Series, DataFrame, `shape` / `columns` / `dtypes` / `describe`, selecting columns, `loc` and `iloc`, filtering, sorting, adding a column and a row (`pd.concat`), changing a value, `rename`, deleting columns and rows (`drop`), copying a DataFrame (`=` vs. `.copy()`)
+3. Import data (`pd.read_csv`); other ways (Excel, GitHub link, Colab, Google Drive) are shown in read-only reference cells
+4. Look at the data: `head`, `tail`, `shape`, `info`, `describe`, `value_counts`
+5. Clean the data: duplicates, spelling mistakes, impossible values, missing values, deleting columns we do not need
+6. One column at a time: count plot, histograms, box plot, mean vs. median
+7. Encoding: `map` (label / ordinal), `pd.get_dummies` (one-hot), on a `.copy()` of the data
+8. Export and import the cleaned data (`to_csv`, `read_csv`)
+9. Relationships with survival: `groupby`, `pivot_table`, heatmap, `pd.cut`, `crosstab`
+10. New columns: FamilySize, IsAlone, boys vs. men from the name, correlation
+11. Would you have survived? (simple filtering with your own values)
+12. Conclusion and EDA checklist
+13. Assignment, marking guide and where to find data (Data in Brief, IEEE DataPort, Scientific Data, Mendeley Data, Kaggle, UCI, World Bank, WHO, Bangladesh open data, ...)
+
+The notebook keeps only a few charts. For every other chart type, see `../12. Data Visualization Handbook`.
 
 Tested with pandas 2.2 and pandas 3.0: runs top to bottom without errors or warnings.
