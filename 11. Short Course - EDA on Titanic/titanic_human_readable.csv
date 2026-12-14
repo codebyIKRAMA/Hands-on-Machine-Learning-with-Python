@@ -5,9 +5,10 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 4,Survived,1st,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",female,35.0,1,0,113803,53.1,C123,Southampton
 5,Not Survived,3rd,"Allen, Mr. William Henry",male,35.0,0,0,373450,8.05,,Southampton
 6,Not Survived,3rd,"Moran, Mr. James",male,,0,0,330877,8.4583,,Queenstown
+6,Not Survived,3rd,"Moran, Mr. James",male,,0,0,330877,8.4583,,Queenstown
 7,Not Survived,1st,"McCarthy, Mr. Timothy J",male,54.0,0,0,17463,51.8625,E46,Southampton
 8,Not Survived,3rd,"Palsson, Master. Gosta Leonard",male,2.0,3,1,349909,21.075,,Southampton
-9,Survived,3rd,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",female,27.0,0,2,347742,11.1333,,Southampton
+9,Survived,3rd,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",Female,27.0,0,2,347742,11.1333,,Southampton
 10,Survived,2nd,"Nasser, Mrs. Nicholas (Adele Achem)",female,14.0,1,0,237736,30.0708,,Cherbourg
 11,Survived,3rd,"Sandstrom, Miss. Marguerite Rut",female,4.0,1,1,PP 9549,16.7,G6,Southampton
 12,Survived,1st,"Bonnell, Miss. Elizabeth",female,58.0,0,0,113783,26.55,C103,Southampton
@@ -15,7 +16,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 14,Not Survived,3rd,"Andersson, Mr. Anders Johan",male,39.0,1,5,347082,31.275,,Southampton
 15,Not Survived,3rd,"Vestrom, Miss. Hulda Amanda Adolfina",female,14.0,0,0,350406,7.8542,,Southampton
 16,Survived,2nd,"Hewlett, Mrs. (Mary D Kingcome) ",female,55.0,0,0,248706,16.0,,Southampton
-17,Not Survived,3rd,"Rice, Master. Eugene",male,2.0,4,1,382652,29.125,,Queenstown
+17,Not Survived,3rd,"Rice, Master. Eugene",Male,2.0,4,1,382652,29.125,,Queenstown
 18,Survived,2nd,"Williams, Mr. Charles Eugene",male,,0,0,244373,13.0,,Southampton
 19,Not Survived,3rd,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",female,31.0,1,0,345763,18.0,,Southampton
 20,Survived,3rd,"Masselmani, Mrs. Fatima",female,,0,0,2649,7.225,,Cherbourg
@@ -98,14 +99,14 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 97,Not Survived,1st,"Goldschmidt, Mr. George B",male,71.0,0,0,PC 17754,34.6542,A5,Cherbourg
 98,Survived,1st,"Greenfield, Mr. William Bertram",male,23.0,0,1,PC 17759,63.3583,D10 D12,Cherbourg
 99,Survived,2nd,"Doling, Mrs. John T (Ada Julia Bone)",female,34.0,0,1,231919,23.0,,Southampton
-100,Not Survived,2nd,"Kantor, Mr. Sinai",male,34.0,1,0,244367,26.0,,Southampton
+100,Not Survived,2nd,"Kantor, Mr. Sinai",Male,34.0,1,0,244367,26.0,,Southampton
 101,Not Survived,3rd,"Petranec, Miss. Matilda",female,28.0,0,0,349245,7.8958,,Southampton
 102,Not Survived,3rd,"Petroff, Mr. Pastcho (""Pentcho"")",male,,0,0,349215,7.8958,,Southampton
 103,Not Survived,1st,"White, Mr. Richard Frasar",male,21.0,0,1,35281,77.2875,D26,Southampton
 104,Not Survived,3rd,"Johansson, Mr. Gustaf Joel",male,33.0,0,0,7540,8.6542,,Southampton
 105,Not Survived,3rd,"Gustafsson, Mr. Anders Vilhelm",male,37.0,2,0,3101276,7.925,,Southampton
 106,Not Survived,3rd,"Mionoff, Mr. Stoytcho",male,28.0,0,0,349207,7.8958,,Southampton
-107,Survived,3rd,"Salkjelsvik, Miss. Anna Kristine",female,21.0,0,0,343120,7.65,,Southampton
+107,Survived,3rd,"Salkjelsvik, Miss. Anna Kristine",Female,21.0,0,0,343120,7.65,,Southampton
 108,Survived,3rd,"Moss, Mr. Albert Johan",male,,0,0,312991,7.775,,Southampton
 109,Not Survived,3rd,"Rekic, Mr. Tido",male,38.0,0,0,349249,7.8958,,Southampton
 110,Survived,3rd,"Moran, Miss. Bertha",female,,1,0,371110,24.15,,Queenstown
@@ -119,6 +120,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 118,Not Survived,2nd,"Turpin, Mr. William John Robert",male,29.0,1,0,11668,21.0,,Southampton
 119,Not Survived,1st,"Baxter, Mr. Quigg Edmond",male,24.0,0,1,PC 17558,247.5208,B58 B60,Cherbourg
 120,Not Survived,3rd,"Andersson, Miss. Ellis Anna Maria",female,2.0,4,2,347082,31.275,,Southampton
+121,Not Survived,2nd,"Hickman, Mr. Stanley George",male,21.0,2,0,S.O.C. 14879,73.5,,Southampton
 121,Not Survived,2nd,"Hickman, Mr. Stanley George",male,21.0,2,0,S.O.C. 14879,73.5,,Southampton
 122,Not Survived,3rd,"Moore, Mr. Leonard Charles",male,,0,0,A4. 54510,8.05,,Southampton
 123,Not Survived,2nd,"Nasser, Mr. Nicholas",male,32.5,1,0,237736,30.0708,,Cherbourg
@@ -256,7 +258,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 255,Not Survived,3rd,"Rosblom, Mrs. Viktor (Helena Wilhelmina)",female,41.0,0,2,370129,20.2125,,Southampton
 256,Survived,3rd,"Touma, Mrs. Darwis (Hanne Youssef Razi)",female,29.0,0,2,2650,15.2458,,Cherbourg
 257,Survived,1st,"Thorne, Mrs. Gertrude Maybelle",female,,0,0,PC 17585,79.2,,Cherbourg
-258,Survived,1st,"Cherry, Miss. Gladys",female,30.0,0,0,110152,86.5,B77,Southampton
+258,Survived,1st,"Cherry, Miss. Gladys",Female,30.0,0,0,110152,86.5,B77,Southampton
 259,Survived,1st,"Ward, Miss. Anna",female,35.0,0,0,PC 17755,512.3292,,Cherbourg
 260,Survived,2nd,"Parrish, Mrs. (Lutie Davis)",female,50.0,0,1,230433,26.0,,Southampton
 261,Not Survived,3rd,"Smith, Mr. Thomas",male,,0,0,384461,7.75,,Queenstown
@@ -266,7 +268,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 265,Not Survived,3rd,"Henry, Miss. Delia",female,,0,0,382649,7.75,,Queenstown
 266,Not Survived,2nd,"Reeves, Mr. David",male,36.0,0,0,C.A. 17248,10.5,,Southampton
 267,Not Survived,3rd,"Panula, Mr. Ernesti Arvid",male,16.0,4,1,3101295,39.6875,,Southampton
-268,Survived,3rd,"Persson, Mr. Ernst Ulrik",male,25.0,1,0,347083,7.775,,Southampton
+268,Survived,3rd,"Persson, Mr. Ernst Ulrik",male,250.0,1,0,347083,7.775,,Southampton
 269,Survived,1st,"Graham, Mrs. William Thompson (Edith Junkins)",female,58.0,0,1,PC 17582,153.4625,C125,Southampton
 270,Survived,1st,"Bissette, Miss. Amelia",female,35.0,0,0,PC 17760,135.6333,C99,Southampton
 271,Not Survived,1st,"Cairns, Mr. Alexander",male,,0,0,113798,31.0,,Southampton
@@ -301,6 +303,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 300,Survived,1st,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",female,50.0,0,1,PC 17558,247.5208,B58 B60,Cherbourg
 301,Survived,3rd,"Kelly, Miss. Anna Katherine ""Annie Kate""",female,,0,0,9234,7.75,,Queenstown
 302,Survived,3rd,"McCoy, Mr. Bernard",male,,2,0,367226,23.25,,Queenstown
+302,Survived,3rd,"McCoy, Mr. Bernard",male,,2,0,367226,23.25,,Queenstown
 303,Not Survived,3rd,"Johnson, Mr. William Cahoone Jr",male,19.0,0,0,LINE,0.0,,Southampton
 304,Survived,2nd,"Keane, Miss. Nora A",female,,0,0,226593,12.35,E101,Queenstown
 305,Not Survived,3rd,"Williams, Mr. Howard Hugh ""Harry""",male,,0,0,A/5 2466,8.05,,Southampton
@@ -316,7 +319,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 315,Not Survived,2nd,"Hart, Mr. Benjamin",male,43.0,1,1,F.C.C. 13529,26.25,,Southampton
 316,Survived,3rd,"Nilsson, Miss. Helmina Josefina",female,26.0,0,0,347470,7.8542,,Southampton
 317,Survived,2nd,"Kantor, Mrs. Sinai (Miriam Sternin)",female,24.0,1,0,244367,26.0,,Southampton
-318,Not Survived,2nd,"Moraweck, Dr. Ernest",male,54.0,0,0,29011,14.0,,Southampton
+318,Not Survived,2nd,"Moraweck, Dr. Ernest",Male,54.0,0,0,29011,14.0,,Southampton
 319,Survived,1st,"Wick, Miss. Mary Natalie",female,31.0,0,2,36928,164.8667,C7,Southampton
 320,Survived,1st,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",female,40.0,1,1,16966,134.5,E34,Cherbourg
 321,Not Survived,3rd,"Dennis, Mr. Samuel",male,22.0,0,0,A/5 21172,7.25,,Southampton
@@ -393,7 +396,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 392,Survived,3rd,"Jansson, Mr. Carl Olof",male,21.0,0,0,350034,7.7958,,Southampton
 393,Not Survived,3rd,"Gustafsson, Mr. Johan Birger",male,28.0,2,0,3101277,7.925,,Southampton
 394,Survived,1st,"Newell, Miss. Marjorie",female,23.0,1,0,35273,113.275,D36,Cherbourg
-395,Survived,3rd,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",female,24.0,0,2,PP 9549,16.7,G6,Southampton
+395,Survived,3rd,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",Female,24.0,0,2,PP 9549,16.7,G6,Southampton
 396,Not Survived,3rd,"Johansson, Mr. Erik",male,22.0,0,0,350052,7.7958,,Southampton
 397,Not Survived,3rd,"Olsson, Miss. Elina",female,31.0,0,0,350407,7.8542,,Southampton
 398,Not Survived,2nd,"McKane, Mr. Peter David",male,46.0,0,0,28403,26.0,,Southampton
@@ -512,6 +515,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 511,Survived,3rd,"Daly, Mr. Eugene Patrick",male,29.0,0,0,382651,7.75,,Queenstown
 512,Not Survived,3rd,"Webber, Mr. James",male,,0,0,SOTON/OQ 3101316,8.05,,Southampton
 513,Survived,1st,"McGough, Mr. James Robert",male,36.0,0,0,PC 17473,26.2875,E25,Southampton
+513,Survived,1st,"McGough, Mr. James Robert",male,36.0,0,0,PC 17473,26.2875,E25,Southampton
 514,Survived,1st,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",female,54.0,1,0,PC 17603,59.4,,Cherbourg
 515,Not Survived,3rd,"Coleff, Mr. Satio",male,24.0,0,0,349209,7.4958,,Southampton
 516,Not Survived,1st,"Walker, Mr. William Anderson",male,47.0,0,0,36967,34.0208,D46,Southampton
@@ -528,7 +532,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 527,Survived,2nd,"Ridsdale, Miss. Lucy",female,50.0,0,0,W./C. 14258,10.5,,Southampton
 528,Not Survived,1st,"Farthing, Mr. John",male,,0,0,PC 17483,221.7792,C95,Southampton
 529,Not Survived,3rd,"Salonen, Mr. Johan Werner",male,39.0,0,0,3101296,7.925,,Southampton
-530,Not Survived,2nd,"Hocking, Mr. Richard George",male,23.0,2,1,29104,11.5,,Southampton
+530,Not Survived,2nd,"Hocking, Mr. Richard George",Male,23.0,2,1,29104,11.5,,Southampton
 531,Survived,2nd,"Quick, Miss. Phyllis May",female,2.0,1,1,26360,26.0,,Southampton
 532,Not Survived,3rd,"Toufik, Mr. Nakli",male,,0,0,2641,7.2292,,Cherbourg
 533,Not Survived,3rd,"Elias, Mr. Joseph Jr",male,17.0,1,1,2690,7.2292,,Cherbourg
@@ -777,6 +781,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 776,Not Survived,3rd,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",male,18.0,0,0,347078,7.75,,Southampton
 777,Not Survived,3rd,"Tobin, Mr. Roger",male,,0,0,383121,7.75,F38,Queenstown
 778,Survived,3rd,"Emanuel, Miss. Virginia Ethel",female,5.0,0,0,364516,12.475,,Southampton
+778,Survived,3rd,"Emanuel, Miss. Virginia Ethel",female,5.0,0,0,364516,12.475,,Southampton
 779,Not Survived,3rd,"Kilgannon, Mr. Thomas J",male,,0,0,36865,7.7375,,Queenstown
 780,Survived,1st,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",female,43.0,0,1,24160,211.3375,B3,Southampton
 781,Survived,3rd,"Ayoub, Miss. Banoura",female,13.0,0,0,2687,7.2292,,Cherbourg
@@ -843,6 +848,7 @@ PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
 842,Not Survived,2nd,"Mudd, Mr. Thomas Charles",male,16.0,0,0,S.O./P.P. 3,10.5,,Southampton
 843,Survived,1st,"Serepeca, Miss. Augusta",female,30.0,0,0,113798,31.0,,Cherbourg
 844,Not Survived,3rd,"Lemberopolous, Mr. Peter L",male,34.5,0,0,2683,6.4375,,Cherbourg
+845,Not Survived,3rd,"Culumovic, Mr. Jeso",male,17.0,0,0,315090,8.6625,,Southampton
 845,Not Survived,3rd,"Culumovic, Mr. Jeso",male,17.0,0,0,315090,8.6625,,Southampton
 846,Not Survived,3rd,"Abbing, Mr. Anthony",male,42.0,0,0,C.A. 5547,7.55,,Southampton
 847,Not Survived,3rd,"Sage, Mr. Douglas Bullen",male,,8,2,CA. 2343,69.55,,Southampton
